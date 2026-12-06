@@ -43,9 +43,10 @@ import {
 } from '../../shared/public-app-url.util';
 
 
+import { SaPreloaderComponent } from '../../shared/sa-preloader/sa-preloader.component';
 @Component( {
   selector: 'app-post-displayer',
-  imports: [
+  imports: [SaPreloaderComponent, 
     CommonModule,
     RouterModule,
     FormsModule,

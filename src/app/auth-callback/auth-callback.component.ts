@@ -5,6 +5,7 @@ import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { AuthContextService } from '../services/auth-context.service';
 import { SayItOnboardingService } from '../services/sayit-onboarding.service';
 
+import { SaPreloaderComponent } from '../shared/sa-preloader/sa-preloader.component';
 /**
  * Lands here from TODD's hosted login with ?token=<custom token>&state=...
  * Verifies `state` against what AuthContextService.signIn() stashed,
@@ -14,11 +15,11 @@ import { SayItOnboardingService } from '../services/sayit-onboarding.service';
 @Component( {
   selector: 'app-auth-callback',
   standalone: true,
-  imports: [CommonModule, RouterModule],
+  imports: [SaPreloaderComponent, CommonModule, RouterModule],
   template: `
     <div class="callback-shell" data-cy="auth-callback-shell">
       <ng-container *ngIf="!errorMessage">
-        <span class="callback-spinner" aria-hidden="true"></span>
+        <sa-preloader mode="spinner" [size]="40"></sa-preloader>
         <p>{{ status }}</p>
       </ng-container>
       <ng-container *ngIf="errorMessage">

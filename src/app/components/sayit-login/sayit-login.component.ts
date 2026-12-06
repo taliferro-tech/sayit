@@ -5,6 +5,7 @@ import { take } from 'rxjs/operators';
 
 import { AuthContextService } from '../../services/auth-context.service';
 
+import { SaPreloaderComponent } from '../../shared/sa-preloader/sa-preloader.component';
 /**
  * /login is a handoff for returning members, guards and deep links: it
  * goes straight to TODD's hosted login (the same page every TODD app
@@ -13,10 +14,11 @@ import { AuthContextService } from '../../services/auth-context.service';
  */
 @Component( {
   selector: 'app-sayit-login',
+  imports: [SaPreloaderComponent],
   standalone: true,
   template: `
     <div class="sign-in-shell" data-cy="sign-in-shell">
-      <span class="sign-in-spinner" aria-hidden="true"></span>
+      <sa-preloader mode="spinner"></sa-preloader>
       <p>Taking you to sign in...</p>
     </div>
   `,

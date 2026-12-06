@@ -98,7 +98,7 @@
               <button *ngIf="!isAssistantPost(post) && !isOwnPost(post)" type="button" class="sy-interest sy-text__interest" [class.sy-interest--on]="isInterested(post)"
                 (click)="onInterestedClick(post, $event)" [disabled]="isExpressingInterestFor(post) || isInterested(post)">
                 <ng-container *ngIf="isExpressingInterestFor(post); else textInterestLabel">
-                  <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Sending…
+                  <sa-preloader mode="spinner"></sa-preloader> Sending…
                 </ng-container>
                 <ng-template #textInterestLabel>
                   <i *ngIf="isInterested(post)" class="fa-solid fa-check" aria-hidden="true"></i>
@@ -213,7 +213,7 @@
         <button *ngIf="!isAssistantPost(post) && !isOwnPost(post)" type="button" class="sy-interest" [class.sy-interest--on]="isInterested(post)"
           (click)="onInterestedClick(post, $event)" [disabled]="isExpressingInterestFor(post) || isInterested(post)">
           <ng-container *ngIf="isExpressingInterestFor(post); else interestLabel">
-            <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Sending…
+            <sa-preloader mode="spinner"></sa-preloader> Sending…
           </ng-container>
           <ng-template #interestLabel>
             <i *ngIf="isInterested(post)" class="fa-solid fa-check" aria-hidden="true"></i>

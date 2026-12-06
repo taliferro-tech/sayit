@@ -42,6 +42,7 @@ import { SayItOnboardingService } from '../services/sayit-onboarding.service';
 import { ClickSoundDirective } from '../shared/directives/click-sound.directive';
 import { AppPromoComponent } from '../shared/app-promo/app-promo.component';
 import { SayitTopbarComponent } from '../shared/sayit-topbar/sayit-topbar.component';
+import { SaPreloaderComponent } from '../shared/sa-preloader/sa-preloader.component';
 declare var bootstrap: any;
 
 // Group interface for private/public groups
@@ -49,7 +50,7 @@ declare var bootstrap: any;
 @Component( {
   selector: 'app-chat-board',
   standalone: true,
-  imports: [
+  imports: [SaPreloaderComponent, 
     CommonModule,
     FormsModule,
     RouterModule,
