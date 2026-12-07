@@ -1,6 +1,6 @@
 {
   "name": "sayit",
-  "version": "2026.12.5-build.1",
+  "version": "2026.12.6-build.1",
   "scripts": {
     "auth:ui": "npx google-artifactregistry-auth",
     "ng": "ng",
@@ -65,5 +65,5 @@
     "msgpackr-extract@3.0.4": true,
     "protobufjs@7.6.6": true
   },
-  "commit": "e314e00"
+  "commit": "f9c1ec6"
 }
